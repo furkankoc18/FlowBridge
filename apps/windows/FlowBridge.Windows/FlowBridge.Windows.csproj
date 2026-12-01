@@ -18,7 +18,7 @@
 
   <ItemGroup>
     <PackageReference Include="DSoft.Makaretu.Dns.Multicast" Version="1.0.2412.112" />
-    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
